@@ -1,0 +1,11 @@
+{
+  "@@locale": "vi",
+  "counterAppBarTitle": "Bộ đếm",
+  "@counterAppBarTitle": {
+    "description": "Tiêu đề bộ đếm"
+  },
+  "currencyAppBarTitle": "Chuyển số tiền",
+  "@currencyAppBarTitle": {
+    "description": "Tiêu đề trang chuyển số tiền thành chữ"
+  }
+}

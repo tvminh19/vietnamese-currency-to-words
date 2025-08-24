@@ -1,0 +1,11 @@
+{
+    "@@locale": "es",
+    "counterAppBarTitle": "Contador",
+    "@counterAppBarTitle": {
+        "description": "Texto mostrado en la AppBar de la página del contador"
+        },
+        "currencyAppBarTitle": "Moneda",
+        "@currencyAppBarTitle": {
+            "description": "Título para la página del conversor de moneda"
+        }
+}
